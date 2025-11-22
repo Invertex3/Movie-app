@@ -1,0 +1,60 @@
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .movies-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 1rem;
+    }
+
+    .reviews-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .movie-detail {
+        flex-direction: column;
+    }
+
+    .movie-detail-poster {
+        flex: none;
+        text-align: center;
+    }
+
+    .movie-detail-poster img {
+        max-width: 300px;
+    }
+
+    .modal-content {
+        margin: 10% auto;
+        width: 95%;
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-section h2 {
+        font-size: 2rem;
+    }
+
+    .movies-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .movie-poster {height:220px}
+
+    .add-review {padding:1rem}
+
+    .movie-detail-poster {flex-basis:200px}
+}
